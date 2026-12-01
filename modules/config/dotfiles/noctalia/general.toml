@@ -1,5 +1,7 @@
 [shell]
 polkit_agent = true
+umbriel_overview_type_to_launch_enabled = true
+umbriel_overview_close_on_launch_enabled = true
 
 [shell.animation]
 speed = 2
@@ -23,7 +25,8 @@ open_near_click_control_center = true
 wallpaper_placement = "floating"
 
 [shell.window_switcher]
-style = "carousel"
+style = "grid"
+mru = true
 
 [osd]
 position = "bottom_center" 
@@ -142,6 +145,9 @@ type = "clipboard"
 
 [system.monitor]
 enabled = true
+
+[audio]
+enable_overdrive = true
 
 [lockscreen]
 enabled = true

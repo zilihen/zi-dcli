@@ -143,3 +143,6 @@ default_floating_size = { width = 0.5, height = 0.6}
 match.app_id = "(qalculate.*)"
 default_floating = true
 default_floating_size = { width = 0.5, height = 0.6}
+
+[include.optional]
+files = ["noctalia.toml"]
