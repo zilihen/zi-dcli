@@ -4,6 +4,10 @@ files = [
     "outputs.toml"
 ]
 
+[include.optional]
+files = ["noctalia.toml"]
+
+
 [environment]
 ELECTRON_OZONE_PLATFORM_HINT = "wayland"
 QT_QPA_PLATFORMTHEME = "qt6ct"
@@ -144,5 +148,3 @@ match.app_id = "(qalculate.*)"
 default_floating = true
 default_floating_size = { width = 0.5, height = 0.6}
 
-[include.optional]
-files = ["noctalia.toml"]
