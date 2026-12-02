@@ -6,8 +6,8 @@
 
 "Mod+P" = "spawn foot"
 "Mod+E" = "spawn luciole"
-"Super" = "spawn noctalia msg panel-toggle launcher"
-"Super+Space" = "spawn noctalia msg panel-toggle control-center"
+"Super+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Space" = "spawn noctalia msg panel-toggle control-center"
 "Mod+L" = "spawn noctalia msg session lock"
 "Mod+W" = "spawn noctalia msg panel-toggle wallpaper"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
@@ -31,6 +31,7 @@
 ##############################
 
 "Print" = "spawn noctalia msg screenshot-region"
+"Mod+Print" = "spawn noctalia msg annotate"
 
 ##############################
 #    Windows Management      #
@@ -40,7 +41,7 @@
 "Mod+F" = "window-toggle-fullscreen"
 "Mod+M" = "window-toggle-maximize-to-edges"
 "Mod+C" = "window-center"
-"Mod+Space" = "window-toggle-floating"
+"Mod+Ctrl+Space" = "window-toggle-floating"
 "Mod+Tab" = "spawn noctalia msg window-switcher"
 
 "Mod+Left" = "window-focus-left"
@@ -63,7 +64,7 @@
 #   Workspace Management     #
 ##############################
 
-"Super+Tab" = "overview-toggle"
+"Super" = "overview-toggle"
 "Alt+BracketRight" = "workspace-next"
 "Alt+BracketLeft" = "workspace-previous"
 "Mod+1" = "workspace-switch 1"
