@@ -24,7 +24,7 @@ end = ["tray", "battery", "group:plugins", "keyboard_layout"]
 [[bar.default.capsule_group]]
 id = "plugins"
 enabled = true
-members = ["prponkshe/umbriel-displays:bar", "andrewdems/printers:printer"]
+members = ["prponkshe/umbriel-displays:bar", "andrewdems/printers:printer", "noctalia/screen_recorder:recorder"]
 fill = "#000000"
 
 [[bar.default.capsule_group]]

@@ -7,7 +7,7 @@ alias nrsf='sudo nixos-rebuild switch --impure --flake .'
 alias hx='helix'
 alias windows='docker compose --file ~/.config/dcli/modules/vm/winapps/compose.yaml'
 alias l='ll'
-alias code='vscodium'
+# alias code='vscodium'
 alias annotate='noctalia msg annotate'
 starship init fish | source
 

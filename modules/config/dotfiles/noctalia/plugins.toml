@@ -1,5 +1,5 @@
 [plugins]
-enabled = ["andrewdems/printers", "prponkshe/umbriel-displays", "noctalia/notes"]
+enabled = ["andrewdems/printers", "prponkshe/umbriel-displays", "noctalia/notes", "noctalia/screen_recorder"]
 
 [plugin_settings."andrewdems/printers"]
 show_when_idle = true
