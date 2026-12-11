@@ -8,9 +8,11 @@ mode = "2256x1504@59.999"
 position = [0, 0]
 scale = 1
 vrr = "always"
-min_workspaces = 5
+workspaces = ["1", "2", "3"]
 workspace_axis = "vertical"
 
 [output."IPA E242 0000000000000"]
 position = [2256, 0]
 workspace_axis = "vertical"
+vrr = "always"
+workspaces = "global"

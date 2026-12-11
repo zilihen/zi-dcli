@@ -16,6 +16,9 @@ QT_QPA_PLATFORMTHEME = "qt6ct"
 #     General Settings       #
 ##############################
 
+[workspaces]
+cross_output_switch = "pull"
+
 [general]
 autostart = ["noctalia"]
 mod_key = "Alt"
@@ -103,21 +106,20 @@ follows_mouse = "off"
 #       Windows Rules        #
 ##############################
 
-
 [[window_rule]]
-match.app_id = "(steam)|(.*PrismLauncher)"
-default_workspace = 2
+match.app_id = "discord"
+default_workspace = "1"
 default_focused = false
 
 [[window_rule]]
-match.app_id = "discord"
-default_workspace = 1
+match.app_id = "(steam)|(.*PrismLauncher)"
+default_workspace = "2"
 default_focused = false
 
 [[window_rule]]
 match.content_type = "game"
 default_focused = false
-default_workspace = 2
+default_workspace = "3"
 default_fullscreen = true
 default_floating = true
 hdr = "fullscreen"
@@ -126,7 +128,16 @@ vrr = "always"
 [[window_rule]]
 match.app_id = "^steam_app_[0-9]*$"
 default_focused = false 
-default_workspace = 2
+default_workspace = "3"
+default_fullscreen = true
+default_floating = true
+hdr = "fullscreen"
+vrr = "always"
+
+[[window_rule]]
+match.app_id = "Minecraft.*"
+default_focused = false 
+default_workspace = "3"
 default_fullscreen = true
 default_floating = true
 hdr = "fullscreen"
